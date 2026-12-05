@@ -1,0 +1,76 @@
+{
+    "parent":  "lanesideshrine:block/incense_stick_base",
+    "textures":  {
+                     "stick":  "lanesideshrine:block/incense_stick_lit_12"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      7,
+                                      0,
+                                      7
+                                  ],
+                         "to":  [
+                                    9,
+                                    13,
+                                    9
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                2,
+                                                                13
+                                                            ],
+                                                     "texture":  "#stick"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               2,
+                                                               0,
+                                                               4,
+                                                               13
+                                                           ],
+                                                    "texture":  "#stick"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                4,
+                                                                0,
+                                                                6,
+                                                                13
+                                                            ],
+                                                     "texture":  "#stick"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               6,
+                                                               0,
+                                                               8,
+                                                               13
+                                                           ],
+                                                    "texture":  "#stick"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             8,
+                                                             0,
+                                                             10,
+                                                             2
+                                                         ],
+                                                  "texture":  "#stick"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               8,
+                                                               2,
+                                                               10,
+                                                               4
+                                                           ],
+                                                    "texture":  "#stick"
+                                                }
+                                   }
+                     }
+                 ]
+}

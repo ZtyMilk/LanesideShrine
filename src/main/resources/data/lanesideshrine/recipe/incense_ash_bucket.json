@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": "lanesideshrine:incense_ash",
+    "B": "minecraft:bucket"
+  },
+  "result": {
+    "id": "lanesideshrine:incense_ash_bucket",
+    "count": 1
+  }
+}

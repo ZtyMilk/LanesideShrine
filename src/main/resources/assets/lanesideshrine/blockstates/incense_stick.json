@@ -1,0 +1,52 @@
+{
+    "variants":  {
+                     "stage=0":  {
+                                     "model":  "lanesideshrine:block/incense_stick_unlit"
+                                 },
+                     "stage=1":  {
+                                     "model":  "lanesideshrine:block/incense_stick_lit_1"
+                                 },
+                     "stage=2":  {
+                                     "model":  "lanesideshrine:block/incense_stick_lit_2"
+                                 },
+                     "stage=3":  {
+                                     "model":  "lanesideshrine:block/incense_stick_lit_3"
+                                 },
+                     "stage=4":  {
+                                     "model":  "lanesideshrine:block/incense_stick_lit_4"
+                                 },
+                     "stage=5":  {
+                                     "model":  "lanesideshrine:block/incense_stick_lit_5"
+                                 },
+                     "stage=6":  {
+                                     "model":  "lanesideshrine:block/incense_stick_lit_6"
+                                 },
+                     "stage=7":  {
+                                     "model":  "lanesideshrine:block/incense_stick_lit_7"
+                                 },
+                     "stage=8":  {
+                                     "model":  "lanesideshrine:block/incense_stick_lit_8"
+                                 },
+                     "stage=9":  {
+                                     "model":  "lanesideshrine:block/incense_stick_lit_9"
+                                 },
+                     "stage=10":  {
+                                      "model":  "lanesideshrine:block/incense_stick_lit_10"
+                                  },
+                     "stage=11":  {
+                                      "model":  "lanesideshrine:block/incense_stick_lit_11"
+                                  },
+                     "stage=12":  {
+                                      "model":  "lanesideshrine:block/incense_stick_lit_12"
+                                  },
+                     "stage=13":  {
+                                      "model":  "lanesideshrine:block/incense_stick_lit_13"
+                                  },
+                     "stage=14":  {
+                                      "model":  "lanesideshrine:block/incense_stick_lit_14"
+                                  },
+                     "stage=15":  {
+                                      "model":  "lanesideshrine:block/incense_stick_lit_15"
+                                  }
+                 }
+}

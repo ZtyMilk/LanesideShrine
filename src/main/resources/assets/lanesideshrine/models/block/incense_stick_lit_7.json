@@ -1,0 +1,6 @@
+{
+    "parent":  "lanesideshrine:block/incense_stick_base",
+    "textures":  {
+                     "stick":  "lanesideshrine:block/incense_stick_lit_7"
+                 }
+}

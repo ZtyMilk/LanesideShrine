@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "level=1,lit=false": {
+      "model": "lanesideshrine:block/incense_ash_cauldron_level1"
+    },
+    "level=1,lit=true": {
+      "model": "lanesideshrine:block/incense_ash_cauldron_level1_lit"
+    },
+    "level=2,lit=false": {
+      "model": "lanesideshrine:block/incense_ash_cauldron_level2"
+    },
+    "level=2,lit=true": {
+      "model": "lanesideshrine:block/incense_ash_cauldron_level2_lit"
+    },
+    "level=3,lit=false": {
+      "model": "lanesideshrine:block/incense_ash_cauldron_full"
+    },
+    "level=3,lit=true": {
+      "model": "lanesideshrine:block/incense_ash_cauldron_full_lit"
+    }
+  }
+}

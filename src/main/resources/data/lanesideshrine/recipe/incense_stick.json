@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PS",
+    "WS",
+    "WS"
+  ],
+  "key": {
+    "P": "lanesideshrine:pollen",
+    "W": "lanesideshrine:wood_powder",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "lanesideshrine:incense_stick",
+    "count": 4
+  }
+}

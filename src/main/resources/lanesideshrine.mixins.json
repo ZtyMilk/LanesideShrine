@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "com.github.ztymilk.lanesideshrine.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"AbstractFurnaceBlockEntityMixin",
+		"ExampleMixin",
+		"MobMixin",
+		"StructureMixin",
+		"StructurePiecesBuilderAccessor",
+		"StructureTemplateAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
